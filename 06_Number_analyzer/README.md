@@ -7,7 +7,7 @@ The program calculates:
 - Number of digits
 - Sum of digits
 - Largest digit
-- Smallest digitsdg
+- Smallest digit
 - Number of even digits
 - Number of odd digits
 - Reversed number
