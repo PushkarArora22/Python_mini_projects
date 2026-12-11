@@ -1,7 +1,7 @@
 # Python Mini Calculator
 
 A simple command-line calculator built with Python.
-hvjh
+
 ## Features
 - Addition
 - Subtraction
