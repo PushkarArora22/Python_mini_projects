@@ -19,7 +19,7 @@ A command-line calculator supporting:
 
 📁 Folder: `01_Mini_Calculator`
 
----fdj
+---
 
 ### 2. 📝 Text Analyzer
 A command-line text analyzer that displays:
