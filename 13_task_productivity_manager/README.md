@@ -4,7 +4,7 @@ A simple command-line **Task Manager** built with Python. The application allows
 
 This project was created to practice Python fundamentals and understand how different concepts can work together in a functional program.
 
-## 🚀 Features
+## 🚀 Features sdvsd
 
 - ➕ Add new tasks
 - 📋 View all tasks with their current status
