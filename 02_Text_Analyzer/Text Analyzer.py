@@ -1,7 +1,7 @@
 def main():
     a=input("Enter a sentence")
     print(f"Total Characters: {count_characters(a)}")
-    print(f"Total Words: {count_words(a)}")
+    print(f"Total Words: {count_words(a)}")bn
     print(f"Uppercase: {upper_case(a)}")
     print(f"Lowercase: {lower_case(a)}")
     print(f"Reversed: {reverse_txt(a)}")
